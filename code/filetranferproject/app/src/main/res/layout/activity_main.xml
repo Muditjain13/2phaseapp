@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Initializing..."
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/authStatusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Auth: Not registered"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/caStatusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CA Status: Not found"
+        android:textSize="14sp"
+        android:textColor="#FF6B6B"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/fileInfoText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No file selected"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/wifiStatusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="WiFi Status: Initializing..."
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/selectFileButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select File"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/sendFileButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send File"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/receiveFileButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Receive File"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/checkReceivedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check Received Files"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/verifySignatureButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Verify PDF Signature"
+        android:layout_marginBottom="8dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fadeScrollbars="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/verifyResultText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/receivedFileText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No files received"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

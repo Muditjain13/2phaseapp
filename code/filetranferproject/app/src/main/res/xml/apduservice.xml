@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/servicedesc"
+    android:requireDeviceUnlock="false"
+    android:apduServiceBanner="@drawable/ic_launcher_foreground">
+
+    <aid-group android:description="@string/aiddescription" android:category="other">
+        <!-- Your 8-byte AID that matches the code: F001020304050607 -->
+        <aid-filter android:name="F001020304050607"/>
+    </aid-group>
+</host-apdu-service>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Send/Receive File</string>
+
+    <!-- NFC Service strings -->
+    <string name="servicedesc">Secure File Transfer NFC Service</string>
+    <string name="aiddescription">File Transfer AID Group</string>
+
+    <!-- UI strings -->
+    <string name="select_file">Select File</string>
+    <string name="check_received">Check Received Files</string>
+    <string name="nfc_status">NFC Status: Ready</string>
+    <string name="file_info">No file selected</string>
+    <string name="received_files">No received files</string>
+
+    <!-- Status messages -->
+    <string name="nfc_not_available">NFC not available on this device</string>
+    <string name="nfc_disabled">NFC is disabled - Please enable in settings</string>
+    <string name="nfc_ready">NFC ready</string>
+    <string name="file_ready">File ready for transfer</string>
+    <string name="connecting">Connecting to reader...</string>
+    <string name="transfer_complete">Transfer completed successfully</string>
+
+    <!-- Error messages -->
+    <string name="error_file_read">Error reading selected file</string>
+    <string name="error_file_too_large">File too large. Maximum size is 50MB</string>
+    <string name="error_no_file_manager">No file manager found</string>
+    <string name="error_storage_access">Storage access error</string>
+    <string name="error_permission_denied">Permission denied</string>
+
+    <!-- Permission messages -->
+    <string name="storage_permission_title">Storage Permission Required</string>
+    <string name="storage_permission_message">This app needs access to files to save received signed files. This is required for the file transfer functionality.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="skip_permission">Skip</string>
+    <string name="all_files_access_message">For full file access on Android 11+, please grant \'All files access\' permission in the next screen.</string>
+
+    <!-- File info -->
+    <string name="file_size_format">Size: %d bytes</string>
+    <string name="file_extension_format">Extension: %s</string>
+    <string name="file_checksum_format">MD5: %s</string>
+    <string name="files_saved_to">Files will be saved to:</string>
+    <string name="no_signed_files">No signed files received yet</string>
+    <string name="signed_files_found">Signed files found:</string>
+
+    <!-- Notification strings -->
+    <string name="notification_channel_name">File Transfer Service</string>
+    <string name="notification_channel_description">NFC File Transfer Service</string>
+    <string name="notification_title">NFC File Transfer</string>
+    <string name="notification_ready">NFC Service Ready</string>
+    <string name="notification_processing">Processing file transfer...</string>
+    <string name="notification_complete">File transfer completed</string>
+</resources>
